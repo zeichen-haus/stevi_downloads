@@ -1,0 +1,13 @@
+{
+  "pflichtdokumente": [
+    "5b-DichiarazioneTitoloImmobile",
+    "6e-ComunicazioneDatiCatastali"
+  ],
+  "pakete": [
+    "1a-RichiestaFornituraHome",
+    "1a-RichiestaFornituraBusiness",
+    "1b-RichiestaVolturaHome",
+    "1b-RichiestaVolturaBusiness",
+    "1c-RichiestaFornituraAltriUsi"
+  ]
+}
